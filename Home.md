@@ -1,1 +1,14 @@
-Home
+# Privacy preserving OAuth service using TEEs
+
+## Timetable
+* [Important dates](important-dates)
+* [Work journal](work-journal)
+* [Meeting notes](meeting-notes)
+
+## Project Specifications
+* [Specifications](https://github.com/scs/ba-thesis-oauth-tee/files/11553276/specV3.pdf)
+* [Drawings](drawings)
+
+## Project initialisation
+* [Getting started](getting-started)
+* [Teaclave Installation Notes](Teaclave-Installation-Notes)
