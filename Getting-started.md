@@ -24,4 +24,11 @@ docker-compose -f <(envsubst < docker-compose.yml) -f <(envsubst < demo-indirect
 
 # Custom logic in execution environment
 
+## Hello World!
+I made a [commit](https://github.com/scs/ba-thesis-oauth-tee-worker/commit/a3a5da9147761294ee4815c9bc437e37f0efa3e3) to run a simple hello world in the enclave. After re-adding the verification logic back the "low funds" error was somehow resolved. I don't really know why it was catching it in the first place.
+
+In this [commit](https://github.com/scs/ba-thesis-oauth-tee-worker/commit/2e70000dce690bfcc9d097cb9045993bf0ff98d2), I made a very bare-bones tcp echo server which can handle multiple connections.
+
+## OAuth server
+
 
