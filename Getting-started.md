@@ -31,4 +31,7 @@ In this [commit](https://github.com/scs/ba-thesis-oauth-tee-worker/commit/2e7000
 
 ## OAuth server
 
+### OAuth2 Library
+We have decided to try and get the OAuth2 library to compile on the enclave. This means forking it and adjusting the dependancies to only use sgx compatible libraries (mostly picked from [MesaLock-Linux](https://github.com/mesalock-linux). This fork can be found [here](https://github.com/TitusVM/oauth2-rs-sgx).
+
 
